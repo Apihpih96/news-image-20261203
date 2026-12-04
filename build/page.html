@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #f2ede1;
+    color: #16130e;
+  }
+  .page { width: 1024px; height: 1024px; padding: 30px 34px 24px; display: flex; flex-direction: column; }
+
+  /* Masthead */
+  .toprule { height: 6px; background: #16130e; }
+  .kicker {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 17px; font-weight: 700; letter-spacing: 3px;
+    padding: 8px 2px 6px; border-bottom: 2px solid #16130e;
+  }
+  .kicker .accent { color: #c8102e; }
+  h1 {
+    font-family: "Arial Black", "Arial Bold", Arial, sans-serif;
+    font-size: 118px; line-height: 1.0;
+    letter-spacing: -2px; text-align: center;
+    padding: 10px 0 6px;
+  }
+  .subhead {
+    display: flex; align-items: center; gap: 14px;
+    padding: 4px 0 12px;
+  }
+  .subhead .line { flex: 1; height: 2px; background: #16130e; }
+  .subhead .txt {
+    font-size: 20px; font-weight: 700; letter-spacing: 4px; white-space: nowrap;
+  }
+
+  /* Grid */
+  .grid { display: flex; flex-direction: column; gap: 16px; flex: 1; }
+  .row { display: flex; gap: 16px; }
+  .row.r1 { flex: 53; }
+  .row.r2 { flex: 47; }
+  .card {
+    background: #fffdf6;
+    border: 3px solid #16130e;
+    box-shadow: 5px 5px 0 #16130e;
+    padding: 12px 14px 10px;
+    display: flex; flex-direction: column; align-items: center;
+    text-align: center;
+  }
+  .card.r1 { width: 306.6px; }
+  .card.r2 { width: 468px; }
+  .tag {
+    font-size: 13px; font-weight: 700; letter-spacing: 2.5px;
+    color: #fffdf6; background: #c8102e;
+    padding: 3px 10px; margin-bottom: 8px;
+  }
+  .illo { margin-bottom: 8px; }
+  .headline {
+    font-family: "Arial Black", "Arial Bold", Arial, sans-serif;
+    font-size: 31px; line-height: 1.04; letter-spacing: -0.3px;
+    margin-bottom: 7px; text-transform: uppercase;
+  }
+  .card.r2 .headline { font-size: 34px; }
+  .story {
+    font-size: 19px; line-height: 1.25; color: #3c372c; font-weight: 500;
+    max-width: 96%;
+  }
+
+  /* Footer */
+  .footrule { height: 3px; background: #16130e; margin-top: 14px; }
+  .footer {
+    display: flex; justify-content: space-between;
+    font-size: 14px; font-weight: 700; letter-spacing: 2px;
+    padding-top: 7px; color: #16130e;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="toprule"></div>
+  <div class="kicker"><span>THE WORLD · IN ONE IMAGE</span><span class="accent">FIVE STORIES</span></div>
+  <h1>3 DECEMBER 2026</h1>
+  <div class="subhead">
+    <div class="line"></div>
+    <div class="txt">THURSDAY'S WORLD NEWS</div>
+    <div class="line"></div>
+  </div>
+
+  <div class="grid">
+    <div class="row r1">
+      <div class="card r1">
+        <div class="tag">UKRAINE</div>
+        <svg class="illo" width="180" height="96" viewBox="0 0 180 96">
+          <rect x="30" y="30" width="120" height="60" fill="#16130e"/>
+          <rect x="40" y="40" width="14" height="14" fill="#f2ede1"/>
+          <rect x="62" y="40" width="14" height="14" fill="#f2ede1"/>
+          <rect x="84" y="40" width="14" height="14" fill="#f2ede1"/>
+          <rect x="106" y="40" width="14" height="14" fill="#f2ede1"/>
+          <rect x="40" y="62" width="14" height="14" fill="#f2ede1"/>
+          <rect x="106" y="62" width="14" height="14" fill="#f2ede1"/>
+          <rect x="84" y="70" width="18" height="20" fill="#c8102e"/>
+          <polygon points="86,32 92,10 98,26 104,6 110,32" fill="#e8641b"/>
+          <polygon points="90,32 94,18 98,32" fill="#f6b40e"/>
+          <line x1="0" y1="90" x2="180" y2="90" stroke="#16130e" stroke-width="4"/>
+          <line x1="150" y1="30" x2="150" y2="6" stroke="#16130e" stroke-width="4"/>
+          <polygon points="150,6 168,12 150,18" fill="#16130e"/>
+        </svg>
+        <div class="headline">Russia Strikes Kyiv Mall</div>
+        <div class="story">Wave of deadly attacks causes chaos in Ukraine's capital</div>
+      </div>
+
+      <div class="card r1">
+        <div class="tag">UNITED STATES</div>
+        <svg class="illo" width="180" height="96" viewBox="0 0 180 96">
+          <rect x="14" y="70" width="152" height="6" fill="#16130e"/>
+          <rect x="40" y="34" width="100" height="36" fill="#16130e"/>
+          <rect x="40" y="34" width="100" height="8" fill="#c8102e"/>
+          <rect x="52" y="46" width="20" height="6" fill="#fffdf6"/>
+          <rect x="52" y="56" width="34" height="6" fill="#fffdf6"/>
+          <rect x="112" y="46" width="18" height="16" fill="#f6b40e"/>
+          <rect x="115" y="42" width="12" height="4" fill="#16130e"/>
+          <rect x="86" y="52" width="8" height="18" fill="#16130e"/>
+          <circle cx="90" cy="48" r="7" fill="#16130e"/>
+          <circle cx="90" cy="79" r="6" fill="#16130e"/>
+          <rect x="86" y="48" width="3" height="16" fill="#fffdf6"/>
+          <path d="M30 20 h20 M30 26 h14" stroke="#16130e" stroke-width="3"/>
+          <path d="M130 20 h20 M136 26 h14" stroke="#16130e" stroke-width="3"/>
+        </svg>
+        <div class="headline">Nvidia Boss Grilled in Senate</div>
+        <div class="story">Jensen Huang's first public US Senate hearing amid AI concerns</div>
+      </div>
+
+      <div class="card r1">
+        <div class="tag">INDONESIA</div>
+        <svg class="illo" width="180" height="96" viewBox="0 0 180 96">
+          <path d="M20 70 Q40 40 70 46 Q95 20 120 40 Q150 34 160 58 Q150 82 120 78 Q90 92 60 80 Q30 86 20 70 Z" fill="#16130e"/>
+          <polygon points="70,52 78,30 84,46 92,24 98,50" fill="#e8641b"/>
+          <polygon points="104,56 110,40 116,56" fill="#e8641b"/>
+          <polygon points="74,52 80,40 86,52" fill="#f6b40e"/>
+          <circle cx="132" cy="20" r="10" fill="none" stroke="#16130e" stroke-width="3"/>
+          <line x1="132" y1="14" x2="132" y2="26" stroke="#16130e" stroke-width="3"/>
+          <line x1="126" y1="20" x2="138" y2="20" stroke="#16130e" stroke-width="3"/>
+        </svg>
+        <div class="headline">Papua Riots Kill Dozens</div>
+        <div class="story">At least 38 dead in unrest linked to independence protests</div>
+      </div>
+    </div>
+
+    <div class="row r2">
+      <div class="card r2">
+        <div class="tag">CHINA</div>
+        <svg class="illo" width="240" height="90" viewBox="0 0 240 90">
+          <rect x="78" y="18" width="84" height="56" rx="10" fill="#16130e"/>
+          <rect x="92" y="34" width="20" height="14" rx="3" fill="#8fd3f4"/>
+          <rect x="128" y="34" width="20" height="14" rx="3" fill="#8fd3f4"/>
+          <rect x="96" y="58" width="48" height="6" rx="3" fill="#fffdf6"/>
+          <line x1="96" y1="18" x2="88" y2="4" stroke="#16130e" stroke-width="4"/>
+          <line x1="144" y1="18" x2="152" y2="4" stroke="#16130e" stroke-width="4"/>
+          <rect x="30" y="36" width="30" height="20" rx="4" fill="#fffdf6" stroke="#16130e" stroke-width="3"/>
+          <line x1="40" y1="46" x2="70" y2="46" stroke="#16130e" stroke-width="4"/>
+          <circle cx="46" cy="46" r="5" fill="#c8102e"/>
+          <rect x="180" y="36" width="34" height="18" rx="4" fill="#16130e"/>
+          <rect x="184" y="40" width="12" height="10" fill="#f6b40e"/>
+        </svg>
+        <div class="headline">China Proposes Robot "Kill Switch"</div>
+        <div class="story">New rules drafted to regulate human&ndash;robot companion relationships</div>
+      </div>
+
+      <div class="card r2">
+        <div class="tag">MIDDLE EAST</div>
+        <svg class="illo" width="240" height="90" viewBox="0 0 240 90">
+          <polygon points="120,8 128,34 156,34 133,50 142,76 120,60 98,76 107,50 84,34 112,34" fill="none" stroke="#16130e" stroke-width="5"/>
+          <line x1="96" y1="12" x2="146" y2="80" stroke="#c8102e" stroke-width="7"/>
+          <circle cx="52" cy="52" r="14" fill="#16130e"/>
+          <circle cx="188" cy="52" r="14" fill="#16130e"/>
+          <line x1="66" y1="52" x2="106" y2="52" stroke="#16130e" stroke-width="5"/>
+          <line x1="134" y1="52" x2="174" y2="52" stroke="#16130e" stroke-width="5" stroke-dasharray="8 6"/>
+        </svg>
+        <div class="headline">Israel Coalition Talks Hit Ultimatum</div>
+        <div class="story">Race to form a new governing coalition stalls as deadline nears</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footrule"></div>
+  <div class="footer"><span>REPORTED AS FIRST PUBLISHED</span><span>3 DEC 2026</span></div>
+</div>
+</body>
+</html>
